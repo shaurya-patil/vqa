@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Question Answering AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Visual Question Answering</h1>
+            <p class="subtitle">Upload an image and ask anything about it.</p>
+        </header>
+
+        <div class="upload-area" id="drop-zone">
+            <div id="upload-placeholder">
+                <div class="upload-icon">📁</div>
+                <p>Drag & drop an image here, or click to select</p>
+            </div>
+            <img id="preview" class="preview-image" alt="Image preview">
+            <input type="file" id="file-input" accept="image/*">
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="question-input" placeholder="e.g., What color is the car?" autocomplete="off">
+        </div>
+
+        <button id="ask-btn">Ask Question</button>
+
+        <div class="loading" id="loading-indicator">
+            Processing... This might take a moment.
+        </div>
+
+        <div class="result-area" id="result-area">
+            <div class="result-label">Answer</div>
+            <div class="answer-text" id="answer-text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

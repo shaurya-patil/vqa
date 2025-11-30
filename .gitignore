@@ -1,0 +1,7 @@
+*.png
+data/
+.venv/
+*.pkl
+*.pth
+
+__pycache__/
